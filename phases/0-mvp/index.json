@@ -1,0 +1,66 @@
+{
+  "project": "가계부 분석기",
+  "phase": "0-mvp",
+  "steps": [
+    {
+      "step": 0,
+      "name": "project-setup",
+      "status": "pending"
+    },
+    {
+      "step": 1,
+      "name": "csv-parsing",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "transactions",
+      "status": "pending"
+    },
+    {
+      "step": 3,
+      "name": "claude-service",
+      "status": "pending"
+    },
+    {
+      "step": 4,
+      "name": "supabase-setup",
+      "status": "pending"
+    },
+    {
+      "step": 5,
+      "name": "auth-flow",
+      "status": "pending"
+    },
+    {
+      "step": 6,
+      "name": "analysis-api",
+      "status": "pending"
+    },
+    {
+      "step": 7,
+      "name": "dashboard",
+      "status": "pending"
+    },
+    {
+      "step": 8,
+      "name": "analysis-detail",
+      "status": "pending"
+    },
+    {
+      "step": 9,
+      "name": "landing-page",
+      "status": "pending"
+    },
+    {
+      "step": 10,
+      "name": "polar-billing",
+      "status": "pending"
+    },
+    {
+      "step": 11,
+      "name": "deploy",
+      "status": "pending"
+    }
+  ]
+}
